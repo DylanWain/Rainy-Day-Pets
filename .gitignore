@@ -36,3 +36,8 @@ next-env.d.ts
 /.wrangler/
 /outputs/
 /work/
+
+# Local map-generation intermediates; the finished panorama is committed separately.
+/public/images/map-tour/tiles/
+/public/images/map-tour/*.png
+/scripts/
